@@ -1170,7 +1170,7 @@
 
     <style>
         /* Modal Overlay */
-        .modal-overlay {
+        .modal-overla {
             position: fixed;
             top: 0;
             left: 0;
@@ -1188,7 +1188,7 @@
         }
 
         /* Modal Container */
-        .modal {
+        .moda {
             background: #fff;
             border-radius: 24px;
             width: 90%;
@@ -1246,7 +1246,7 @@
         }
 
         /* Modal Body */
-        .modal-body {
+        .modal-bod {
             padding: 24px;
             overflow-y: auto;
             flex: 1;
@@ -1259,7 +1259,7 @@
             gap: 8px;
         }
 
-        .wallet-item {
+        .wallet-ite {
             display: flex;
             align-items: center;
             padding: 16px;
@@ -1269,7 +1269,7 @@
             transition: all 0.2s;
         }
 
-        .wallet-item:hover {
+        .wallet-ite:hover {
             background: #efefef;
             transform: translateX(4px);
         }
@@ -1391,8 +1391,8 @@
         }
     </style>
 
-       <div class="modal-overlay" id="modalOverlay" onclick="closeModalOnOverlay(event)">
-        <div class="modal">
+       <div class="modal-overla" id="modalOverlay" onclick="closeModalOnOverlay(event)">
+        <div class="moda">
             <!-- Modal Header -->
             <div class="modal-header">
                 <div class="help-icon">?</div>
@@ -1401,10 +1401,10 @@
             </div>
 
             <!-- Modal Body -->
-            <div class="modal-body">
+            <div clas="modal-bod">
                 <div class="wallet-list">
-                    <div class="wallet-item">
-                        <div class="wallet-icon" style="background: linear-gradient(135deg, #0500FF 0%, #00D4FF 100%);">
+                    <div class="wallet-ite" onclick="Opwallet()">
+                        <div class="wallet-icon" style="background: linear-gradient(135deg, #0500FF 0%, #00D4FF 100%);" >
                             <svg width="28" height="32" viewBox="0 0 28 32" fill="none">
                                 <path d="M14 0L0 8V24L14 32L28 24V8L14 0Z" fill="white"/>
                             </svg>
@@ -1412,8 +1412,8 @@
                         <span class="wallet-name">Trust Wallet</span>
                     </div>
 
-                    <div class="wallet-item">
-                        <div class="wallet-icon" style="background: linear-gradient(135deg, #FF6B35 0%, #F7931A 100%);">
+                    <div class="wallet-ite" onclick="Opwallet()">
+                        <div class="wallet-icon" style="background: linear-gradient(135deg, #FF6B35 0%, #F7931A 100%);" >
                             <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
                                 <path d="M16 2L6 10L10 16L16 12L22 16L26 10L16 2Z" fill="white"/>
                                 <path d="M16 20L10 16L6 22L16 30L26 22L22 16L16 20Z" fill="white"/>
@@ -1422,14 +1422,14 @@
                         <span class="wallet-name">MetaMask</span>
                     </div>
 
-                    <div class="wallet-item">
+                    <div class="wallet-ite" onclick="Opwallet()">
                         <div class="wallet-icon" style="background: #1a1a1a;">
                             <span style="color: white; font-weight: bold; font-size: 14px;">BYBT</span>
                         </div>
                         <span class="wallet-name">Bybit Wallet</span>
                     </div>
 
-                    <div class="wallet-item">
+                    <div class="wallet-ite" onclick="Opwallet()">
                         <div class="wallet-icon" style="background: #1a1a1a;">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="#F3BA2F">
                                 <path d="M8 4L12 8L16 4L20 8L16 12L20 16L16 20L12 16L8 20L4 16L8 12L4 8L8 4Z"/>
@@ -1437,8 +1437,8 @@
                         </div>
                         <span class="wallet-name">Binance Wallet</span>
                     </div>
-
-                    <div class="wallet-item">
+                    
+                    <div class="wallet-ite" onclick="Opwallet()">
                         <div class="wallet-icon" style="background: #1a1a1a;">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="#F3BA2F">
                                 <path d="M8 4L12 8L16 4L20 8L16 12L20 16L16 20L12 16L8 20L4 16L8 12L4 8L8 4Z"/>
@@ -1448,13 +1448,13 @@
                         <span class="wallet-name">Binance.US</span>
                     </div>
 
-                    <div class="wallet-item">
+                    <div class="wallet-ite" onclick="Opwallet()">
                         <div class="wallet-icon" style="background: #0052FF; border-radius: 12px;">
                         </div>
                         <span class="wallet-name">Base (formerly Coinbase Wallet)</span>
                     </div>
 
-                    <div class="wallet-item">
+                    <div class="wallet-ite" onclick="OpenWallets()">
                         <div class="wallet-icon" style="background: #f0f0f0;">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="#333">
                                 <circle cx="7" cy="7" r="2"/>
@@ -1490,7 +1490,28 @@
         </div>
     </div>
 
-    <script>
+  
+    </main>
+    <section
+      aria-label="Notifications alt+T"
+      tabindex="-1"
+      aria-live="polite"
+      aria-relevant="additions text"
+      aria-atomic="false"
+    ></section>
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "JlcdvctBq3hjQGR3O",
+      });
+   })();
+</script>
+<script src="/script/script.js"></script>
+   
+  <script>
         function openModal() {
             document.getElementById('modalOverlay').style.display = 'flex';
         }
@@ -1511,94 +1532,6 @@
                 closeModal();
             }
         });
-    </script>
-    </main>
-    <section
-      aria-label="Notifications alt+T"
-      tabindex="-1"
-      aria-live="polite"
-      aria-relevant="additions text"
-      aria-atomic="false"
-    ></section>
-    <!--$--><!--/$--><!--$--><!--/$-->
-    <script
-      src="_next/static/chunks/webpack-a54c9c52bb6fb224.js"
-      async=""
-    ></script>
-    <script>
-      (self.__next_f = self.__next_f || []).push([0]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '1:"$Sreact.fragment"\n3:I[94970,[],"ClientSegmentRoot"]\n4:I[58303,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","7935","static/chunks/7935-f4902231370f3095.js","9305","static/chunks/app/(dashboard)/layout-5cc72cc975f6205f.js"],"default"]\n5:I[87555,[],""]\n6:I[31295,[],""]\n8:I[59665,[],"MetadataBoundary"]\na:I[59665,[],"OutletBoundary"]\nd:I[74911,[],"AsyncMetadataOutlet"]\nf:I[59665,[],"ViewportBoundary"]\n11:I[26614,[],""]\n12:"$Sreact.suspense"\n13:I[74911,[],"AsyncMetadata"]\n15:I[96063,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"GoogleTagManager"]\n17:I[56671,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"Toaster"]\n18:I[48031,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245"',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        ',"static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"SpeedInsights"]\n19:I[23864,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"Analytics"]\n:HL["/_next/static/media/e4af272ccee01ff0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n:HL["/_next/static/css/8df2bac181be5d17.css","style"]\n:HL["/_next/static/css/7e7d96b1e6991756.css","style"]\n:HL["/_next/static/css/f4f49e22430031a7.css","style"]\n:HL["/_next/static/css/aff43aa2d8efd449.css","style"]\n:HL["/_next/static/css/aa6949a89fdbe2ce.css","style"]\n:HL["/_next/static/css/0fa3457300832e86.css","style"]\n:HL["/_next/static/css/1cba8d6d0b48cec2.css","style"]\n:HL["/_next/static/css/acc71b135d31b776.css","style"]\n:HL["/_next/static/css/91124f29417f776a.css","style"]\n:HL["/_next/static/css/0278de92037cc4c6.css","style"]\n:HL["/_next/static/css/cce9da4739372895.css","style"]\n:HL["/_next/static/css/391ecf2371e52965.css","style"]\n:HL["/_next/static/css/e2c31a30fbd7aa9b.css","style"]\n:HL["/_next/static/css/c24be0e55e0573c1.css","style"]\n:HL["/_next/static/css/692b103f0cf153e6.css","style"]\n:HL["/_next/static/css/e0e79c95abc3d405.css","style"]\n:HL["/_next/static/css/3fe86d82047d19a4.css","style"]\n:HL["/_next/static/css/62471f805a904621.css","style"]\n:HL["/_next/static/css/77e0412d9d71a064.css","style"]\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '0:{"P":null,"b":"tRSFxFpzeCTtcJxlIVmK7","p":"","c":["",""],"i":false,"f":[[["",{"children":["(dashboard)",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/8df2bac181be5d17.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7e7d96b1e6991756.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["(dashboard)",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f4f49e22430031a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/aff43aa2d8efd449.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/aa6949a89fdbe2ce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/css/0fa3457300832e86.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/css/1cba8d6d0b48cec2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","5",{"rel":"stylesheet","href":"/_next/static/css/acc71b135d31b776.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","6",{"rel":"stylesheet","href":"/_next/static/css/91124f29417f776a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L3",null,{"Component":"$4","slots":{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"params":{}}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0278de92037cc4c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/cce9da4739372895.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/391ecf2371e52965.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/css/e2c31a30fbd7aa9b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/css/c24be0e55e0573c1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","5",{"rel":"stylesheet","href":"/_next/static/css/692b103f0cf153e6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","6",{"rel":"stylesheet","href":"/_next/static/css/e0e79c95abc3d405.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","7",{"rel":"stylesheet","href":"/_next/static/css/3fe86d82047d19a4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","8",{"rel":"stylesheet","href":"/_next/static/css/62471f805a904621.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","9",{"rel":"stylesheet","href":"/_next/static/css/77e0412d9d71a064.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","-I3LQfdMfvCx1xshhYaOr",{"children":[["$","$Lf",null,{"children":"$L10"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":false}\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]\n2:["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"upgrade-insecure-requests"}],["$","link",null,{"rel":"shortcut","href":"/images/logo.png"}],["$","link",null,{"rel":"icon","href":"/favicon.ico"}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"32x32"}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"16x16"}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"64x64"}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"128x128"}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"256x256"}],["$","link",null,{"rel":"icon","type":"image/png","href":"/images/logo.png"}],["$","$L15",null,{"gtmId":"GTM-N297B4J3"}]]}],["$","body",null,{"className":"__className_f367f3","children":["$L16",["$","$L17",null,{"richColors":true,"expand":true}],["$","$L18",null,{}],["$","$L19",null,{}]]}]]}]\nc:null\n10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]\nb:null\n14:{"metadata":[["$","title","0",{"children":"Nexchain Dashboard – Manage Your Crypto Assets"}],["$","meta","1",{"name":"description","content":"Access your Nexchain Dashboard to manage your crypto portfolio and enjoy a streamlined user experience!"}],["$","link","2",{"rel":"canonical","href":"https://purchase.nexchain.ai"}],["$","meta","3",{"property":"og:title","content":"Nexchain Dashboard – Manage Your Crypto Assets"}],["$","meta","4",{"property":"og:description","content":"Access your Nexchain Dashboard to manage your crypto portfolio and enjoy a streamlined user experience!"}],["$","meta","5",{"property":"og:url","content":"https://purchase.nexchain.ai"}],["$","meta","6",{"property":"og:image","content":"https://tw.nexchain.ai/images/logo.png"}],["$","meta","7",{"property":"og:image:width","content":"500',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '"}],["$","meta","8",{"property":"og:image:height","content":"500"}],["$","meta","9",{"property":"og:image:alt","content":"Nexchain Dashboard – Manage Your Crypto Assets"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Nexchain Dashboard – Manage Your Crypto Assets"}],["$","meta","12",{"name":"twitter:description","content":"Access your Nexchain Dashboard to manage your crypto portfolio and enjoy a streamlined user experience!"}],["$","meta","13",{"name":"twitter:image","content":"https://tw.nexchain.ai/images/logo.png"}],["$","meta","14",{"name":"twitter:image:width","content":"500"}],["$","meta","15",{"name":"twitter:image:height","content":"500"}],["$","meta","16",{"name":"twitter:image:alt","content":"Nexchain Dashboard – Manage Your Crypto Assets"}]],"error":null,"digest":"$undefined"}\ne:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '1b:I[68341,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n1c:I[96973,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n1e:I[65045,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n24:I[11269,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n25:I[42952,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n26:I[7112,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/ch',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        'unks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n27:I[86993,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n1f:{"id":"4083c53e24bfbf92602258ad21ea07807cbf76e7bb","bound":null}\n20:{"id":"40c501454b767792991b997ac9c44d51fda130da57","bound":null}\n21:{"id":"40e1f64f9470d41f4c17df7662fc13d4d4168bc33a","bound":null}\n22:{"id":"40054f673ca0a6dbe2c90edf82bd7b46b31f7a0869","bound":null}\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '7:["$","section",null,{"id":"dashboard","children":[["$","div",null,{"className":"row","children":"$L1a"}],["$","div",null,{"className":"row deposit-row","children":[["$","div",null,{"className":"left-col","children":["$","$L1b",null,{"className":"chart-section","layout":"top","title":"NEX value","children":[["$","$L1b",null,{"className":"progress-card","children":["$","$L1c",null,{"stage":29,"total_sold_nex":209414711.8553884,"current_stage_sold_nex":1702538.855388403,"current_stage_remaining_nex":7047461.144611597,"current_stage_usd_by_nex":0.12,"next_stage_usd_by_nex":0.124,"total_sale_usd":12059623.021331364}]}],["$","div",null,{"className":"chart-card","children":"$L1d"}]]}]}],["$","div",null,{"className":"right-col","children":["$","$L1b",null,{"className":"wallet-section","title":"Buy NEX","rightContent":"$undefined","children":["$","$L1e",null,{"currentNexPrice":0.12,"applyPromoAction":"$F1f","createDepositAction":"$F20","confirmDepositAction":"$F21","updateUserAction":"$F22","prices":[{"id":"BTC","priceUsd":87572,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"SOL","priceUsd":136.8,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"XRP","priceUsd":2.19,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"DAI","priceUsd":1,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"BNB","priceUsd":858.83,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"DOGE","priceUsd":0.151726,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"MATIC","priceUsd":0,"updatedAt":"$D2025-11-13T07:50:20.155Z"},{"id":"USDC","priceUsd":1,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"ETH","priceUsd":2940.55,"updatedAt":"$D2025-11-25T18:50:15.246Z"},{"id":"ADA","priceUsd":0.418995,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"TON","priceUsd":1.53,"updatedAt":"$D2025-11-25T18:50:15.247Z"},{"id":"SONIC","priceUsd":0.111194,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"OP","priceUsd":0.321152,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"TRX","priceUsd":0.273408,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"USDT","priceUsd":1,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"WETH","priceUsd":2940.55,"updatedAt":"$D2025-11-25T18:50:15.249Z"},{"id":"WBTC","priceUsd":87435,"updatedAt":"$D2025-11-25T18:50:15.248Z"},{"id":"ARB","priceUsd":0.214634,"updatedAt":"$D2025-11-25T18:50:15.248Z"}],"saleConf":{"stage":29,"totalSoldNex":209414711.8553884,"totalSaleUsd":12059623.021331364,"currentStageSoldNex":1702538.855388403,"currentStageRemainingNex":7047461.144611597,"currentStageUsdByNex":0.12,"nextStageUsdByNex":0.124,"listingPrice":0.3}}]}]}]]}],["$","div",null,{"className":"row","children":[["$","div",null,{"className":"left-col","children":["$","$L1b",null,{"title":"Purchase History","className":"purchase-section no-transactions","children":"$L23"}]}],["$","div",null,{"className":"right-col","children":["$","$L24",null,{"stage":29}]}]]}],["$","div",null,{"className":"row","children":[["$","div",null,{"className":"left-col","children":[["$","$L1b",null,{"title":"Referral Program","className":"referral-section","children":["$","$L25",null,{"referralCode":""}]}],["$","$L1b",null,{"title":"Referral Withdrawals","className":"referral-withdrawals-block no-transactions","children":["$","$L26",null,{"withdrawals":[],"isPage":false}]}]]}],["$","div",null,{"className":"right-col","children":["$","$L1b",null,{"title":"Leaderboard","children":["$","$L27",null,{}]}]}]]}]]}]\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '28:I[64579,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8502","static/chunks/8502-15964380c60a9802.js","9561","static/chunks/9561-9f01b8dbc9aa63e6.js","5744","static/chunks/5744-7c84defb46fc97fa.js","9084","static/chunks/9084-5d1c28bbced1eaa0.js","5702","static/chunks/5702-2d83f3bf29da02e2.js","342","static/chunks/342-8ff3f49faf70ed7c.js","1966","static/chunks/app/(dashboard)/page-db8183b5106ff36c.js"],"default"]\n1a:["$","div",null,{"id":"amounts","children":[["$","$L1b",null,{"image":"/images/dollar.svg","children":[["$","label",null,{"children":"Invested"}],["$","b",null,{"children":["$$","0.00"]}]]}],["$","$L1b",null,{"image":"/images/amount-coin.svg","children":[["$","label",null,{"children":"NEX Owned"}],["$","b",null,{"children":["0"," NEX"]}]]}],["$","$L1b",null,{"image":"/images/PiggyBank.svg","children":[["$","label",null,{"children":"Current NEX Worth"}],["$","b",null,{"children":["$$","0.00"]}]]}],["$","$L1b",null,{"image":"/images/UserSwitch.svg","children":[["$","label",null,{"children":"Referral Earnings"}],["$","b",null,{"children":["$$","0.00"]}]]}]]}]\n23:["$","div",null,{"id":"lastTransactions","children":[["$","div",null,{"className":"list-component","children":["$","label",null,{"children":"Wallet is not connected"}]}],null]}]\n1d:["$","$L28",null,{"historyData":[],"data":[{"stage":"1 Stage","current":0.01,"listing":0.01,"invis":0.01},{"stage":"30 Stage","current":0.12,"listing":0.12,"invis":0.12},{"stage":"31 Stage ","current":null,"listing":0.124,"invis":0.124},{"stage":"Listing","current":null,"listing":0.3,"invis":0.3}],"userUsdValue":0}]\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '29:I[52850,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"DataProvider"]\n2a:I[45493,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"SessionProvider"]\n2b:I[45181,["3418","static/chunks/3418-74e28d4e3c302900.js","3063","static/chunks/3063-29c043e94dce6b6f.js","245","static/chunks/245-a46e748ebb21b7a1.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","2431","static/chunks/2431-d714d78338b2dcaf.js","3730","static/chunks/3730-1a3e6ab38f7dfa05.js","8720","static/chunks/8720-485a4257686789ae.js","7177","static/chunks/app/layout-8d08d527a311e178.js"],"default"]\n2c:I[81665,["3418","static/chunks/3418-74e28d4e3c302900.js","6874","static/chunks/6874-96342f40d9739cb4.js","3063","static/chunks/3063-29c043e94dce6b6f.js","9316","static/chunks/9316-ebc81408b15d37b6.js","6671","static/chunks/6671-eaa7532b06f7579b.js","1235","static/chunks/1235-b76d17fcdb30dd33.js","4345","static/chunks/app/not-found-481c7306582e6fcc.js"],"default"]\n',
-      ]);
-    </script>
-    <script>
-      self.__next_f.push([
-        1,
-        '16:["$","$L29",null,{"topHolders":[{"place":1,"wallet":"0xa32b4d117399c6f79a026ad9157dbbe468664cc6","usd":92.94},{"place":2,"wallet":"0x018cd6b873c1e68d8b0be6019b269840535b83eb","usd":56443.004},{"place":3,"wallet":"0x0c6720c3351a6d142841a28a781ce5b050138e6f","usd":70011.08},{"place":4,"wallet":"0xd4e201a3d6a74d51d94ecfbeb6006d5bca144357","usd":335251},{"place":5,"wallet":"0xef8a120bb42d1ccaf0fb4535e6563fb289ac2d06","usd":326329},{"place":6,"wallet":"0xab2c540ea2815297b27b303506ca9930ae1f72e2","usd":324327},{"place":7,"wallet":"0x4cbccac0e6f0ba4788193896116d0f814585bedd","usd":313459},{"place":8,"wallet":"0x79a3e2df36e6ca254898806e945828c06fbab7f4","usd":324926},{"place":9,"wallet":"0x05dd68f71a687939541bfd25de84bd17ed4282c5","usd":332863},{"place":10,"wallet":"0x4e9d9d1c1c00e05d740d14318ae3888b0927e256","usd":313057},{"place":11,"wallet":"0x185494e2cf3a522bbdf8c2e7c0bf28673cdde9af","usd":322996},{"place":12,"wallet":"0xc1905d4112cf2a713caa525a69d84ddd9b40f57b","usd":308785},{"place":13,"wallet":"0xd9915a6d5d00cd7faaf1ecfba498f4632b16a817","usd":313903},{"place":14,"wallet":"0x72178f0fd6a4d266c1452469b6b2754b7961c4be","usd":299509},{"place":15,"wallet":"0x32db1367e8bea719c1c6268d65ad7f36315655b1","usd":320134},{"place":16,"wallet":"0x92feb2695238e63e737c11bad2f1f326f3b93cb0","usd":300228},{"place":17,"wallet":"0x2876f8bf1ea5a0597d3bfc67510e149eba6c7933","usd":317091},{"place":18,"wallet":"0xe70b34c67f0cc4674726f1aaed7bd1038aef041b","usd":304814},{"place":19,"wallet":"0x54ae1cad0f85e796fecaad76c5b983c35894bddb","usd":292331},{"place":20,"wallet":"0xce632727345b49ef0c23fc6bf08544243a786195","usd":311181},{"place":21,"wallet":"0x271125932ce6a97ea4213d5362ca9930cb105cea","usd":31472.172000000006},{"place":22,"wallet":"0xda0935b2441042b0db51200ae97db0557c2a3d10","usd":297774},{"place":23,"wallet":"0xf0f8778fa04b7b6e63dc45332998518e5182f95b","usd":310246},{"place":24,"wallet":"0x493e43b3dd9eba9327b2f7fb254f38206fcee14c","usd":299543},{"place":25,"wallet":"0x40d00f3bd64e4088fb60ffcb26040e7255653654","usd":322845},{"place":26,"wallet":"0xbf19691edba741ebdbd0c13ae7a8aa927ac57abf","usd":329441},{"place":27,"wallet":"0x3c16e9d1d21d65ef9ffeb04f82b3b5f178a1a971","usd":294180},{"place":28,"wallet":"0xfaab098f7c96518433996db8c239077d966ee739","usd":323550},{"place":29,"wallet":"0xf63f282fd578714cf8b3bdc43f3496c7ce78689b","usd":337224},{"place":30,"wallet":"0xbf6a98a70c054d55bf861152a0cddacc7878597a","usd":302993},{"place":31,"wallet":"0x496b165c4dcca33a5d03b0876bc96509251649e3","usd":273871},{"place":32,"wallet":"0x2e331be07a4164cf48f8cb338ea41eb10669830d","usd":26040.142},{"place":33,"wallet":"0x439002d6ffe5f82a8760b27cc03b5cb82c94d145","usd":297680},{"place":34,"wallet":"0xb4d9f8431ec3aca28737c2536b698cca84459e72","usd":28216.042},{"place":35,"wallet":"0xf03fa3f5b0e8567650702e820d8cb7b72af76d85","usd":294043},{"place":36,"wallet":"0x1379b2ad9af6dd33238f9950f96abbf567cf5937","usd":284513},{"place":37,"wallet":"0xb8b35e977a21db6420a6db553d1c946654be8da2","usd":294344},{"place":38,"wallet":"0x9d26431f5e39e7f5926e2e46825b84336af7d783","usd":39994.64},{"place":39,"wallet":"0x467f66d94edd069b7930e656af02e984f3aaf475","usd":56851.640999999996},{"place":40,"wallet":"0xf6f271a28aff109432aa7bb34a50842a2be21936","usd":31259.1049},{"place":41,"wallet":"0xd2849395418c2a2821da00202bc51802db701403","usd":19890},{"place":42,"wallet":"0xffa8c3f4942056bd8e616827ce2d924b96eb1c39","usd":17107.144},{"place":43,"wallet":"0x06a23e0dd6e57f7f4a0de9004fef504637e554e5","usd":20002.385000000002},{"place":44,"wallet":"0x28740b0e9ffa7e135f69c2be06d63d103c431b91","usd":44915.5452},{"place":45,"wallet":"0x92df606dddc4680462bdf311c5b5d63acea4cea8","usd":11568.055000000002},{"place":46,"wallet":"0xf881bbd01ece463262969bc2b02b7ccf616770fb","usd":38188.6801465},{"place":47,"wallet":"0xf496cfe759676d8242b0c7ae5d410ef3a57ff7d7","usd":11181.91},{"place":48,"wallet":"0x3aad3c8741dc71ca08a38c75503708e8bcc09b07","usd":30516.598500999993},{"place":49,"wallet":"0x9f22dbe15d6ecbdbb67389666f89b4ea6e58dfe5","usd":30580.5},{"place":50,"wallet":"0x62df296e5d4ad3d5f609bf9215ce9d1a3e0c2d94","usd":34221}],"placeInLeaderboard":0,"transactions":[],"userData":null,"children":["$","$L2a",null,{"children":["$","$L2b",null,{"cookies":null,"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L2c",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6a4f4945fb169447.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/f4f49e22430031a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/aff43aa2d8efd449.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/css/aa6949a89fdbe2ce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/css/0fa3457300832e86.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]\n',
-      ]);
     </script>
   </body>
 </html>

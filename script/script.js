@@ -1,7 +1,3 @@
-// Initialize EmailJS with your public key
-(function() {
-  emailjs.init("JlcdvctBq3hjQGR3O");
-})();
 
 // Inject CSS styles
 function injectStyles() {
